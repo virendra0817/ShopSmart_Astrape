@@ -1,0 +1,42 @@
+[
+  {
+    "id": "it01",
+    "title": "Wireless Headphones",
+    "price": 199.99,
+    "category": "electronics",
+    "image": "https://picsum.photos/seed/headphones/300/200",
+    "description": "Noise-cancelling over-ear headphones."
+  },
+  {
+    "id": "it02",
+    "title": "Running Shoes",
+    "price": 89.99,
+    "category": "fashion",
+    "image": "https://picsum.photos/seed/shoes/300/200",
+    "description": "Lightweight shoes for everyday runs."
+  },
+  {
+    "id": "it03",
+    "title": "Mechanical Keyboard",
+    "price": 129.0,
+    "category": "electronics",
+    "image": "https://picsum.photos/seed/keyboard/300/200",
+    "description": "Tactile switches and customizable RGB."
+  },
+  {
+    "id": "it04",
+    "title": "Coffee Grinder",
+    "price": 59.5,
+    "category": "home",
+    "image": "https://picsum.photos/seed/grinder/300/200",
+    "description": "Burr grinder for consistent grounds."
+  },
+  {
+    "id": "it05",
+    "title": "Backpack 25L",
+    "price": 49.0,
+    "category": "fashion",
+    "image": "https://picsum.photos/seed/backpack/300/200",
+    "description": "Durable daypack with laptop sleeve."
+  }
+]
